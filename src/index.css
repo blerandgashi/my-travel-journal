@@ -1,0 +1,21 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: rgb(246, 109, 109);
+  color: white;
+  height: 3rem;
+}
+svg{
+  width: 30px;
+}
+.content{
+  display: flex;
+  justify-content: center;
+}
